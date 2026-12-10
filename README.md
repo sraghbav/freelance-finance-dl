@@ -231,15 +231,3 @@ A forecast model (previous 12 transactions plus dates, category, and stream; pre
 Original loader (4,977 rows, 1,104 windows), min-max features, out-of-range injection, so the recall figures do not measure realistic detection. Sequence-level split: validation error 0.0491, 64 windows flagged (5.8%), spike/drop recall 98.2% / 30.3%. User-level split: 0.0577, 52 flagged (4.7%), 100% / 32.9%. Weights in `checkpoints/legacy_minmax_*`; figures in `docs/superseded/`.
 
 ![Qualitative anomaly inspection from the class project](docs/superseded/qualitative_plot.png)
-
----
-
-## Generative AI Disclosure
-
-### DSCI 410L class project
-Claude (Anthropic) was used as an assistant for code organization, docstrings and comments, debugging, drafting the README, suggesting the synthetic-injection evaluation, and running outputs. The core decisions were the student's.
-
-### Honors thesis extension (August to November 2026)
-- **Student:** chose the thesis direction and the definition of "unusual" (expenses and income), wrote `get_user_split` with Claude's guidance, ran commands, reviewed outputs, decided to fix the problems Claude reported, supplied the Berka data, chose to run the model on Berka and on a simulated dataset, and independently scored 12 explanation texts.
-- **Claude:** wrote the remaining code (including the simulator), ran the experiments, **identified** the data-loss, scaling, evaluation-design, grouping, and feature-saturation problems, scored all explanation texts as an LLM judge (it also wrote the prompts and the checker, so it is not independent), wrote the README, and in November 2026 drafted a full version of the thesis chapters. That draft was deleted in December 2026; the student is writing the thesis from scratch.
-- The explanation layer's language model is a local open model (llama3.2:3b), so the explanation layer sends nothing to a third party. The development process is different: working with Claude through Claude Code sent code, command output, and excerpts of the datasets (including transaction rows) to Anthropic. The BudgetWise data and the simulation are synthetic; Berka is real but anonymized and public.
