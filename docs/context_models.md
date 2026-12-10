@@ -47,7 +47,9 @@ Window-level results are also in `ctx_sim_summary.csv` (unit = window) and lead 
 2. **On real bank income, the improved model is far better than the rule.** Berka pooled income: a ×1.5
    spike is caught 63 ± 4% of the time by the forecast model against 4 ± 0% for the rule; a halving
    (drop ×2) 67 ± 4% against 6 ± 1% (direction-known: 74 ± 3% against 31 ± 33%). The main study found no
-   method above 19% for low income on Berka, so **this changes finding 5 of the thesis**. A likely
+   method above 19% for low income on Berka, so **this changes finding 5 of the thesis**. Part of that
+   earlier result came from scoring windows: scored per transaction, even the rule catches 74 ± 2% of
+   tenfold income drops (the forecast model 82 ± 4%); the big difference is for small changes. A likely
    reason (not tested) is that pooled income mixes sources (pension, transfers, deposits) and the model
    uses day of month and gaps to tell which source a payment is from, while the rule judges every
    payment against one median for the whole pooled stream.

@@ -78,7 +78,7 @@ freelance-finance-dl/
 │   └── stats.py, plots.py     # Confidence intervals; thesis figures
 ├── checkpoints/                    # primary_logratio_l3 and others (see below)
 ├── docs/{figures,sweeps,explanation_eval,superseded}/
-├── thesis/                         # abstract, chapters 1-6, appendices, references (Claude first draft, to be rewritten)
+├── thesis/                         # writing schedule; the student's own chapters go in thesis/mine/
 └── notebooks/                      # original class notebooks (NOT updated; stale)
 ```
 
@@ -241,5 +241,5 @@ Claude (Anthropic) was used as an assistant for code organization, docstrings an
 
 ### Honors thesis extension (August to November 2026)
 - **Student:** chose the thesis direction and the definition of "unusual" (expenses and income), wrote `get_user_split` with Claude's guidance, ran commands, reviewed outputs, decided to fix the problems Claude reported, supplied the Berka data, chose to run the model on Berka and on a simulated dataset, and independently scored 12 explanation texts.
-- **Claude:** wrote the remaining code (including the simulator), ran the experiments, **identified** the data-loss, scaling, evaluation-design, grouping, and feature-saturation problems, scored all explanation texts as an LLM judge (it also wrote the prompts and the checker, so it is not independent), wrote the README, and on 2026-11-12 drafted the first full draft of the thesis chapters in `thesis/`, which the student rewrites.
+- **Claude:** wrote the remaining code (including the simulator), ran the experiments, **identified** the data-loss, scaling, evaluation-design, grouping, and feature-saturation problems, scored all explanation texts as an LLM judge (it also wrote the prompts and the checker, so it is not independent), wrote the README, and in November 2026 drafted a full version of the thesis chapters. That draft was deleted in December 2026; the student is writing the thesis from scratch.
 - The explanation layer's language model is a local open model (llama3.2:3b), so the explanation layer sends nothing to a third party. The development process is different: working with Claude through Claude Code sent code, command output, and excerpts of the datasets (including transaction rows) to Anthropic. The BudgetWise data and the simulation are synthetic; Berka is real but anonymized and public.
